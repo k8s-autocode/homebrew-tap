@@ -1,32 +1,32 @@
 class Autocodectl < Formula
   desc "List and attach to Autocode workspaces and tasks"
   homepage "https://github.com/k8s-autocode/k8s-autocode"
-  version "1.8.0"
+  version "1.9.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://api.github.com/repos/k8s-autocode/k8s-autocode/releases/assets/870212251",
+      url "https://api.github.com/repos/k8s-autocode/k8s-autocode/releases/assets/870517211",
           headers: ["Accept: application/octet-stream"]
-      sha256 "d6bec46bb35a556555bbd2941f55a6be631631b7ed25807fcf606d0be570e31c"
+      sha256 "74e99ecd121aa8a815228464d033560e74f51dc97426d49740864d83971c0818"
     end
     on_intel do
-      url "https://api.github.com/repos/k8s-autocode/k8s-autocode/releases/assets/870212259",
+      url "https://api.github.com/repos/k8s-autocode/k8s-autocode/releases/assets/870517212",
           headers: ["Accept: application/octet-stream"]
-      sha256 "b8f85a8cb6e9134db50e6ed7fe6f2189e41039289c25f8a62b8b8fb6815dfa49"
+      sha256 "873f9674dbfad229b5fb3d9b5c0f64f631f93de5da8e55a8c9c5ecad93005ab1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://api.github.com/repos/k8s-autocode/k8s-autocode/releases/assets/870212281",
+      url "https://api.github.com/repos/k8s-autocode/k8s-autocode/releases/assets/870517232",
           headers: ["Accept: application/octet-stream"]
-      sha256 "b43d026b48b61a99d1d5b4a32849a3804a85a8b7b437284a881558c6debea3ae"
+      sha256 "3cc96c096fe84cf19e86b2e40ca1b11f88c15a5b98531574f986ffaab67ef758"
     end
     on_intel do
-      url "https://api.github.com/repos/k8s-autocode/k8s-autocode/releases/assets/870212260",
+      url "https://api.github.com/repos/k8s-autocode/k8s-autocode/releases/assets/870517209",
           headers: ["Accept: application/octet-stream"]
-      sha256 "fe9101b4e3f71aacd437c0580da73896c8b7bd6e222af72be2b316e2596b0a1d"
+      sha256 "ff156a5d666d69043d1ae4ab17ea7d80a8e767ee56a742a3b1b26f0a7c563277"
     end
   end
 
